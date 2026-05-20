@@ -1,0 +1,43 @@
+* {
+    padding: 3px;
+    margin: 5px;
+    box-sizing: border-box;
+}
+.header {
+    background-color: rgb(15, 172, 15);
+}
+.navbar-1{
+    display: flex;
+    background-color: darkcyan;
+    justify-content: center;
+
+}
+.rcc{
+    margin-left: 7px                    ;
+}
+.unorderlist{
+    display: flex;
+    gap: 20px;
+    padding: 10px;
+    list-style: none;
+}
+.div-1{
+    display: flex;
+}
+.span{
+    color: rgb(226, 43, 171);
+}
+.sec-2{
+    display: flex;
+    justify-self: center;
+    gap: 30px;
+}
+.divv{
+    display: flex;
+    
+    justify-content: center;
+
+}
+.images{
+    height: 70px;
+}
